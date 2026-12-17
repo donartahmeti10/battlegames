@@ -1,0 +1,174 @@
+.explore-container {
+  position: relative;
+  padding: 0 5%;
+  overflow: hidden;
+  margin-bottom: 5%;
+  @media (max-width:1000px) {
+    padding: 0 2.5%;
+  }
+  @media (max-width:500px) {
+    margin-top: 15%;
+  }
+  h1 {
+    font-size: max(25px, 2.7vw);
+    z-index: 10;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+  .btn3 {
+    background: transparent;
+    z-index: 3;
+    color: #fff;
+    font-size: max(11px, 0.8vw);
+    border-radius: max(20px, 1.5vw);
+    font-weight: 400;
+    padding: max(13px, 1vw) max(20px, 1.8vw) max(13px, 1vw);
+    overflow: hidden;
+    border: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    @media (max-width: 900px) {
+      margin: 0 auto 2.5%;
+    }
+  }
+  .rec-arrow {
+  display: none !important;
+  }
+  .rec-carousel{
+    display: flex;
+  }
+  .rec-dot {
+    background-color: transparent !important;
+    border: 1px solid #fff !important;
+    box-shadow: none !important;
+    width: max(6px, 0.5vw) !important;
+    height: max(6px, 0.5vw) !important;
+  }
+  .rec-dot_active {
+    background-color: #fff !important;
+    border: none !important;
+  }
+  .rec-item-wrapper{
+    display: block;
+  }
+  .cards{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 3rem 1rem;
+    margin: max(70px, 4.5vw) 0;
+    cursor: pointer;
+    @media (max-width:1300px) {
+      gap: 3rem 5rem;
+      justify-content: center;
+    }
+    @media (max-width:1000px) {
+      gap: 3rem 3rem;
+    }
+    .card{
+        width: calc(32% - 15px);
+        background-color:#0C0A1D;
+        border-radius: max(25px, 1.5vw);
+        padding: 2%;
+        @media (max-width:1300px) {
+          width: calc(40% - 15px);
+        }
+        @media (max-width:1000px) {
+          width: calc(45% - 15px);
+        }
+        @media (max-width:850px) {
+          width: calc(58% - 15px);
+        }
+        @media (max-width:700px) {
+          width: calc(70% - 15px);
+        }
+        @media (max-width:600px) {
+          width: calc(80% - 15px);
+        }
+        @media (max-width:500px) {
+          width: calc(90% - 15px);
+        }
+        @media (max-width:370px) {
+          width: calc(100% - 15px);
+        }
+    }
+    .line-text{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: max(15px,1vw);
+        @media (max-width:500px) {
+          padding: max(10px,1vw);
+        }
+        @media (max-width:400px) {
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         text-align: center;
+         justify-content: center;
+         gap: 1rem 0;
+        }
+        h3{
+            font-size: max(17px,1.4vw);
+            font-weight: 600;
+        }
+    }
+    .arrow{
+        display: flex;
+        align-items: center;
+        gap: max(5px,.5vw);
+        color: #D6E1FF;
+        h5{
+            font-size: max(12px,.8vw);
+        }
+        svg{
+            font-size: max(12px,.8vw);
+        }
+    }
+    .card-menu{
+      display: flex;
+      flex-direction: column;
+    }
+    .menu-item{
+      display: flex;
+      align-items: center;
+      gap: 0 2rem;
+      margin: max(15px,1vw) 0;
+      flex: 1;
+      @media (max-width:400px) {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        gap: 1rem 0;
+      }
+    }
+    .top-chosen{
+      position: relative;
+      .image1{
+        width:max(100px,9vw);
+      }
+    }
+    .line-game{
+      flex: 1;
+      h2{
+        font-size: max(13px,1.1vw);
+        font-weight: 600;
+      }
+      p{
+        font-size: max(11px,.7vw);
+        font-weight: 400;
+        margin: max(5px,.4vw) 0;
+      }
+      small{
+        font-size: max(13px,1vw);
+        font-weight: 500;
+      }
+    }
+  }
+}

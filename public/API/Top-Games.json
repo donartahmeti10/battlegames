@@ -1,0 +1,110 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/top-games/gta.webp",
+          "title": "Action Game",
+          "game": "Grand Theft Auto V: Premium Edition",
+          "price":"$29.99",
+          "button": "BUY NOW"
+        },
+        {
+          "img": "/Images/top-games/scroll.webp",
+          "title": "Action Game",
+          "game": "Apex Legends: Revelry.",
+          "price":"Free",
+          "button": "PLAY NOW"
+        },
+        {
+          "img": "/Images/top-games/image2.webp",
+          "title": "Action Game",
+          "game": "Monster Arena: World",
+          "discount":"$39.99",
+          "item":"Price",
+          "price1":"$29.99",
+          "percent":"-50%",
+          "button": "BUY NOW"
+        },
+        {
+          "img": "/Images/top-games/image3.webp",
+          "title": "Action Game",
+          "game": "Age of Wonders 4",
+          "price":"$49.99",
+          "button": "PLAY NOW"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/top-games/gta.webp",
+          "title": "Action Game",
+          "game": "Grand Theft Auto V: Premium Edition",
+          "price":"$29.99",
+          "button": "BUY NOW"
+        },
+        {
+          "img": "/Images/top-games/scroll.webp",
+          "title": "Action Game",
+          "game": "Apex Legends: Revelry.",
+          "price":"Free",
+          "button": "PLAY NOW"
+        },
+        {
+          "img": "/Images/top-games/image2.webp",
+          "title": "Action Game",
+          "game": "Monster Arena: World",
+          "discount":"$39.99",
+          "item":"Price",
+          "price1":"$29.99",
+          "percent":"-50%",
+          "button": "BUY NOW"
+        },
+        {
+          "img": "/Images/top-games/image3.webp",
+          "title": "Action Game",
+          "game": "Age of Wonders 4",
+          "price":"$49.99",
+          "button": "PLAY NOW"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/top-games/gta.webp",
+          "title": "Action Game",
+          "game": "Grand Theft Auto V: Premium Edition",
+          "price":"$29.99",
+          "button": "BUY NOW"
+        },
+        {
+          "img": "/Images/top-games/scroll.webp",
+          "title": "Action Game",
+          "game": "Apex Legends: Revelry.",
+          "price":"Free",
+          "button": "PLAY NOW"
+        },
+        {
+          "img": "/Images/top-games/image2.webp",
+          "title": "Action Game",
+          "game": "Monster Arena: World",
+          "discount":"$39.99",
+          "item":"Price",
+          "price1":"$29.99",
+          "percent":"-50%",
+          "button": "BUY NOW"
+        },
+        {
+          "img": "/Images/top-games/image3.webp",
+          "title": "Action Game",
+          "game": "Age of Wonders 4",
+          "price":"$49.99",
+          "button": "PLAY NOW"
+        }
+      ]
+    }
+  ]

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.766" height="159.779" viewBox="0 0 258.766 159.779">
+  <defs>
+    <filter id="SALE" x="0" y="0" width="258.766" height="159.779" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur result="blur"/>
+      <feFlood flood-opacity="0.612"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_385" data-name="Group 385" transform="translate(-1479.952 -1339.307) rotate(-2)">
+    <g transform="matrix(1, 0.03, -0.03, 1, 1432.31, 1390.14)" filter="url(#SALE)">
+      <text id="SALE-2" data-name="SALE" transform="translate(3.87 119.8) rotate(-2)" fill="#fff" font-size="104" font-family="OpenSans-Extrabold, Open Sans" font-weight="800"><tspan x="0" y="0">SALE</tspan></text>
+    </g>
+  </g>
+</svg>

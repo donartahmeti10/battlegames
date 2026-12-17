@@ -1,0 +1,213 @@
+.top-container {
+  background: url("../../assets/top/12804207_5073414\ \(1\).svg");
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 0 5% ;
+  color: #fff;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: max(30px, 7vw);
+  @media (max-width:1000px) {
+    padding: 0 2.5%;
+  }
+  .btn3 {
+    background: transparent;
+    z-index: 3;
+    color: #fff;
+    font-size: max(11px, 0.8vw);
+    border-radius: max(20px, 1.5vw);
+    font-weight: 400;
+    padding: max(13px, 1vw) max(20px, 1.8vw) max(13px, 1vw);
+    overflow: hidden;
+    border: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 3%;
+    @media (max-width:900px) {
+      margin: 0 auto max(15px,1.5vw);
+    }
+  }
+  .shadow {
+    background: rgb(18,15,36);
+    background: linear-gradient(176deg, rgba(18,15,36,1) 13%, rgba(173,80,206,0) 50%, rgba(18,15,36,1) 77%);
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 0;
+  }
+  .rec-arrow {
+    background-color: #3a3d55 !important;
+    width: max(35px, 2.6vw) !important;
+    height: max(45px, 2.6vw) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #fff !important;
+    font-size: max(15px, 1vw);
+  }
+  .rec-arrow-right {
+    position: absolute;
+    right: 1%;
+    @media (max-width: 900px) {
+      display: none !important;
+    }
+  }
+  .rec-arrow-left {
+    position: absolute;
+    left: 1%;
+    @media (max-width: 900px) {
+      display: none !important;
+    }
+  }
+  .rec-pagination {
+    justify-content: center;
+    width: 100%;
+    padding-left: 1%;
+    z-index: 10;
+    display: none;
+    @media (max-width:900px) {
+      display: flex;
+      z-index: 100;
+    }
+  }
+  .rec-dot {
+    width: max(17.5px, 1.35vw) !important;
+    height: max(4px, 0.3vw) !important;
+    border-radius: max(3px, 0.25vw) !important;
+    margin: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: #bbb !important;
+    margin: 0 max(3px, 0.2vw) !important;
+    z-index: 10;
+    &:hover,
+    &:active,
+    &:focus {
+      z-index: 100;
+    }
+  }
+  .rec-dot_active {
+    background:#3A6EFF !important;
+    width: max(25px, 2.25vw) !important;
+    z-index: 10;
+  }
+
+  h1 {
+    font-size: max(25px, 2.7vw);
+    z-index: 10;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+  .card-menu {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 3.5rem 3vw;
+    margin: max(70px, 4.5vw) 0;
+    cursor: pointer;
+    @media (max-width: 1150px) {
+      justify-content: center;
+      gap: 3.5rem 9vw;
+    }
+    @media (max-width: 900px) {
+      justify-content: center;
+      gap: 3.5rem 5vw;
+    }
+    .menu-item {
+      width: calc(23% - 15px);
+      background-color: #0c0a1d;
+      border-radius: max(25px, 1.5vw);
+      @media (max-width: 1150px) {
+        width: calc(25% - 15px);
+      }
+      @media (max-width: 900px) {
+        width: calc(45% - 15px);
+      }
+      @media (max-width: 650px) {
+        width: calc(65% - 15px);
+      }
+      @media (max-width: 500px) {
+        width: calc(80% - 15px);
+      }
+      @media (max-width: 400px) {
+        width: calc(100% - 15px);
+      }
+    }
+    .image1 {
+      width: 100%;
+      height: 100%;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+    .bottom-chosen {
+      padding: max(10px, 0.9vw);
+      position: relative;
+      z-index: 2;
+      flex: 1 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      .Price {
+        background-color: #ca00ff;
+        padding: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: max(5px, 1vw);
+        border-radius: 10px;
+        h5 {
+          font-size: max(7px, 0.6vw);
+        }
+      }
+      .btnn {
+        background: #323043;
+        color: #fff;
+        font-size: max(11px, 0.8vw);
+        border-radius: max(20px, 1.5vw);
+        font-weight: 400;
+        padding: max(8px, 0.8vw) max(13px, 1.2vw) max(8px, 0.8vw);
+        overflow: hidden;
+        border: 1px solid #fff;
+        display: flex;
+        align-items: center;
+      }
+      h2 {
+        font-size: max(13px, 0.8vw);
+        font-weight: 400;
+      }
+      p {
+        font-size: max(13px, 1.1vw);
+        font-weight: 600;
+        padding: max(6px, 0.5vw) 0;
+      }
+      h4 {
+        font-size: max(13px, 0.8vw);
+        padding-bottom: max(13px, 1vw);
+        margin-right: max(10px, 1vw);
+      }
+      small {
+        font-size: max(13px, 0.8vw);
+        padding-bottom: max(13px, 1vw);
+      }
+
+      h6 {
+        font-size: max(13px, 0.8vw);
+        padding-bottom: max(13px, 1vw);
+        margin-right: max(10px, 1vw);
+      }
+    }
+    .line-discount {
+      display: flex;
+      align-items: center;
+    }
+  }
+}

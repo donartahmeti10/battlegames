@@ -1,0 +1,180 @@
+footer{
+    background-color: #070419;
+    position: relative;
+    flex-wrap: wrap;
+    padding: 5% 5% 2%;
+    width: 100%;
+    @media (max-width:1000px) {
+      padding: 5% 2.5% 2%;
+    }
+    .middle-footer {
+      display: flex;
+      padding: 1.5% 0;
+    }
+    .left-footer{
+        width: 30%;
+        p{
+            font-size: max(13px,.8vw);
+            color: #fff;
+            margin: max(20px,3vw) 0 max(14px,2vw) 0;
+        }
+        .battle{
+            display: flex;
+            align-items: center;
+            gap: max(3px,.5vw);
+            h2{
+                font-size: max(17px,1.3vw);
+                color: #fff;
+            }
+        }
+        .icon-battle{
+            content: url("../../assets/navbar/Subtraction\ 22.png");
+            width: max(15px, 1.5vw);
+        }
+        .email-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: max(20px, 1.5vw) auto 0;
+            background: transparent;
+            border: 1px solid #FFFFFF;
+            width: 100%;
+            border-radius: max(25px, 2vw);
+            @media (max-width:1000px) {
+              width: 60%;
+            }
+            @media (max-width:800px) {
+              width: 80%;
+            }
+            @media (max-width:600px) {
+              width: 100%;
+            }
+          }
+          span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: max(12.5px, 1.15vw);
+            margin: 0 max(5px, 0.35vw) 0 max(1.3vw, 15px);
+            color: #fff;
+          }
+          input {
+            border: 0;
+            padding: 0 max(4.5px, 0.25vw);
+            background: none;
+            flex: 1;
+            height: max(35px, 3.3vw);
+            font-size: max(10px, 0.8vw);
+            color: #fff;
+            &::placeholder {
+              color: #A09FA7;
+            }
+            &:focus {
+              outline: none;
+            }
+          }
+          .btn {
+            margin-right: max(4px, 0.4vw);
+            border: 0;
+            color: #fff;
+            font-size: max(10px, 0.85vw);
+            padding: max(8px, 0.85vw) max(25px, 2vw) max(8px, 0.9vw);
+            border-radius: max(30px, 3vw);
+          }
+    }
+    .right-footer{
+        width: 70%;
+        justify-content: space-around;
+        display: flex;
+        padding-bottom: 2.5%;
+        @media (max-width:1000px) {
+          text-align: center;
+        }
+        @media (max-width:700px) {
+          gap: 4vw 7vw;
+          display: grid;
+          grid-template-columns: repeat(2, 1fr);
+          align-items: center;
+          text-align: center;
+        }
+        @media (max-width:350px) {
+          gap: 10vw 1vw;
+          display: grid;
+          align-items: center;
+          text-align: center;
+          grid-template-columns: repeat(1, 1fr);
+        }
+        h6 {
+            color: #FFFFFF;
+            font-size: max(13px, 1vw);
+            margin-bottom: max(5px, 0.7vw);
+            font-weight: 500;
+          }
+          ul {
+            display: flex;
+            flex-direction: column;
+            a {
+              font-size: max(12px, 0.9vw);
+              color: #DEDEDE;
+              padding: max(10px,.7vw) 0;
+              font-weight: 400;
+              &:hover {
+                color:var(--main-color);
+                transform: scale(1.02);
+                transition: 0.2s;
+              }
+            }
+          }
+    }
+    .bottom-footer{
+      border-top: 1px solid #FFFFFF;
+      padding: 1.5% 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      h3{
+        color: #DEDEDE;
+        font-size: max(13px,.8vw);
+        cursor: pointer;
+      }
+      .middle-bottom{
+        display: flex;
+        align-items: center;
+      }
+      .circle{
+        width: max(5px,.5vw);
+        height:max(5px,.5vw);
+        border-radius: 50%;
+        background-color: #DEDEDE;
+        margin: 0 max(10px,1vw) ;
+      }
+    }
+}
+
+
+@media (max-width:1000px) {
+  footer .middle-footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5vw 0;
+    .left-footer{
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .right-footer{
+      width: 100%;
+    }
+  }
+}
+@media (max-width:800px) {
+  footer .bottom-footer{
+    display: flex;
+    justify-content: center;
+    gap: 4vw 8vw;
+    }
+}

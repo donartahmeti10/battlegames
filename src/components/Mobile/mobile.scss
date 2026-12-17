@@ -1,0 +1,97 @@
+.mobile-container {
+  position: relative;
+  margin-bottom: 10%;
+  .text-mb {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    @media (max-width:1000px) {
+        padding: 0 2.5%;
+    }
+    h1 {
+      font-size: max(20px, 2.3vw);
+    }
+    p {
+      font-size: max(13px, 1vw);
+      margin-top: 1%;
+      width: 50%;
+      @media (max-width:1000px) {
+        width: 100%;
+      }
+    }
+  }
+  .line-app {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 2rem;
+    margin: max(30px, 2vw) 0 max(80px, 5vw);
+    @media (max-width:400px) {
+        margin: max(30px, 2vw) 0 max(140px, 27vw);
+    }
+    .app1 {
+      content: url("../../assets/engine/google-play-badge.svg");
+      width: max(80px, 8vw);
+    }
+    .app2 {
+      content: url("../../assets/engine/app-store-badge.svg");
+      width: max(80px, 8vw);
+    }
+  }
+  .mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    position: relative;
+    .bg {
+      content: url("../../assets/engine/6f5b5afd-e79f-4aac-9455-ff450088771c.svg");
+      width: 100%;
+      z-index: 1;
+      position: relative;
+    }
+    .shadow-mobile {
+      background: rgb(18, 15, 36);
+      background: linear-gradient(
+        0deg,
+        rgba(18, 15, 36, 1) 15%,
+        rgba(18, 15, 36, 0.8) 50%,
+        rgba(18, 15, 36, 1) 85%
+      );
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      z-index: 4;
+    }
+    .mini-shadow {
+      background: rgb(18, 15, 36);
+      background: linear-gradient(
+        0deg,
+        rgba(18, 15, 36, 1) 6%,
+        rgba(18, 15, 36, 0.12) 85%
+      );
+      position: absolute;
+      bottom: 0;
+      z-index: 5;
+      width: 100%;
+      height: 40%;
+    }
+    .bg-mobile {
+      content: url("../../assets/engine/Group\ 402.svg");
+      width: 50%;
+      position: absolute;
+      z-index: 4;
+    }
+    .mobile-image {
+      content: url("../../assets/engine/Mask\ Group\ 7.svg");
+      width: max(200px,34vw);
+      position: absolute;
+      z-index: 4;
+      bottom: 0;
+    }
+  }
+}

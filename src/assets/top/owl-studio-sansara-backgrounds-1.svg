@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1024" viewBox="0 0 1920 1024">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.261" y1="0.107" x2="0.315" y2="0.936" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#120f24"/>
+      <stop offset="0.189" stop-color="#120f24" stop-opacity="0.976"/>
+      <stop offset="0.498" stop-color="#120f24" stop-opacity="0.522"/>
+      <stop offset="0.852" stop-color="#120f24" stop-opacity="0.949"/>
+      <stop offset="1" stop-color="#120f24"/>
+    </linearGradient>
+  </defs>
+  <rect id="owl-studio-sansara-backgrounds-1" width="1920" height="1024" fill="url(#linear-gradient)"/>
+</svg>

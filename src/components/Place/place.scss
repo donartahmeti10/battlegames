@@ -1,0 +1,94 @@
+.place-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 5% 0 5% 4%;
+  overflow: hidden;
+  @media (max-width:1000px) {
+    padding: 5% 2.5% 10% 2.5%;
+  }
+  .left-place {
+    width: 37%;
+    h1 {
+      font-size: max(25px, 3vw);
+      font-weight: 700;
+    }
+    p {
+      font-size: max(13px, .9vw);
+      font-weight: 400;
+    margin: max(20px,2vw) 0;
+    width: 80%;
+    @media (max-width:1500px) {
+        width: 100%;
+    }
+    }
+  }
+  .right-place {
+    width: 50%;
+    .box {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: auto;
+      .img1 {
+        content: url("../../assets/place/Rectangle\ 835.svg");
+        width: max(570px, 50vw);
+        z-index: 1;
+        // position: absolute;
+        top: 0;
+        right: 0;
+      }
+      .img2 {
+        content: url("../../assets/place/Platform\ –\ collapsed\ left\ side.svg");
+        width: max(490px, 45vw);
+        z-index: 2;
+        position: absolute;
+        top: 5%;
+        right: 0;
+      }
+    }
+  }
+}
+
+
+
+@media (max-width:1000px) {
+    .place-container{
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+        justify-content: center;
+        .left-place{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+        }
+        .right-place{
+            width: 100%;
+            .img1 {
+                width: max(250px, 70vw) !important;
+                z-index: 1;
+                top: 0;
+                right: 0;
+              }
+              .img2 {
+                content: url("../../assets/place/Platform\ –\ collapsed\ left\ side.svg");
+                width: max(210px,60vw) !important;
+                z-index: 2;
+                position: absolute;
+                top: 7% !important;
+                right: 17% !important;
+                @media (max-width:340px) {
+                    right: 15% !important;
+                }
+                @media (max-width:320px) {
+                    right: 13% !important;
+                }
+              }
+        }
+    }
+}

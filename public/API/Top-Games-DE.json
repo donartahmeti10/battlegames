@@ -1,0 +1,110 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/top-games/gta.webp",
+        "title": "Action-Spiel",
+        "game": "Grand Theft Auto V: Premium Edition",
+        "price":"$29.99",
+        "button": "JETZT KAUFEN"
+      },
+      {
+        "img": "/Images/top-games/scroll.webp",
+        "title": "Action-Spiel",
+        "game": "Apex Legends: Feierlichkeiten.",
+        "price":"Kostenlos",
+        "button": "JETZT SPIELEN"
+      },
+      {
+        "img": "/Images/top-games/image2.webp",
+        "title": "Action-Spiel",
+        "game": "Monster Arena: Welt",
+        "discount":"$39.99",
+        "item":"Price",
+        "price1":"$29.99",
+        "percent":"-50%",
+        "button": "JETZT KAUFEN"
+      },
+      {
+        "img": "/Images/top-games/image3.webp",
+        "title": "Action-Spiel",
+        "game": "Zeitalter der Wunder 4",
+        "price":"$49.99",
+        "button": "JETZT SPIELEN"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/top-games/gta.webp",
+        "title": "Action-Spiel",
+        "game": "Grand Theft Auto V: Premium Edition",
+        "price":"$29.99",
+        "button": "JETZT KAUFEN"
+      },
+      {
+        "img": "/Images/top-games/scroll.webp",
+        "title": "Action-Spiel",
+        "game": "Apex Legends: Feierlichkeiten.",
+        "price":"Kostenlos",
+        "button": "JETZT SPIELEN"
+      },
+      {
+        "img": "/Images/top-games/image2.webp",
+        "title": "Action-Spiel",
+        "game": "Monster Arena: Welt",
+        "discount":"$39.99",
+        "item":"Price",
+        "price1":"$29.99",
+        "percent":"-50%",
+        "button": "JETZT KAUFEN"
+      },
+      {
+        "img": "/Images/top-games/image3.webp",
+        "title": "Action-Spiel",
+        "game": "Zeitalter der Wunder 4",
+        "price":"$49.99",
+        "button": "JETZT SPIELEN"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/top-games/gta.webp",
+        "title": "Action-Spiel",
+        "game": "Grand Theft Auto V: Premium Edition",
+        "price":"$29.99",
+        "button": "JETZT KAUFEN"
+      },
+      {
+        "img": "/Images/top-games/scroll.webp",
+        "title": "Action-Spiel",
+        "game": "Apex Legends: Feierlichkeiten.",
+        "price":"Kostenlos",
+        "button": "JETZT SPIELEN"
+      },
+      {
+        "img": "/Images/top-games/image2.webp",
+        "title": "Action-Spiel",
+        "game": "Monster Arena: Welt",
+        "discount":"$39.99",
+        "item":"Price",
+        "price1":"$29.99",
+        "percent":"-50%",
+        "button": "JETZT KAUFEN"
+      },
+      {
+        "img": "/Images/top-games/image3.webp",
+        "title": "Action-Spiel",
+        "game": "Zeitalter der Wunder 4",
+        "price":"$49.99",
+        "button": "JETZT SPIELEN"
+      }
+    ]
+  }
+]

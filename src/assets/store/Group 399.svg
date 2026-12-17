@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="392.707" height="649.704" viewBox="0 0 392.707 649.704">
+  <defs>
+    <filter id="Line_64" x="259.605" y="364.293" width="133.103" height="133.103" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_65" x="210.331" y="433.429" width="68.651" height="64.001" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-2"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_66" x="260.174" y="411.293" width="132.414" height="132.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-3"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-3"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_67" x="256.18" y="459.49" width="136.527" height="136.527" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-4"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-4"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_68" x="210.331" y="480" width="68.651" height="64.001" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-5"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-5"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_69" x="156.226" y="486.165" width="119.332" height="109.886" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-6"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-6"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_70" x="154.779" y="480.05" width="74.943" height="77.143" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-7"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-7"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_71" x="230.185" y="524.523" width="49.146" height="46.867" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-8"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-8"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_72" x="260.171" y="516.296" width="132.42" height="133.408" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-9"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-9"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_73" x="155.836" y="537.752" width="123.14" height="111.724" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-10"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-10"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_74" x="155.799" y="432.786" width="74.401" height="73.427" filterUnits="userSpaceOnUse">
+      <feOffset dy="5" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-11"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-11"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_399" data-name="Group 399" transform="translate(-1382 -1335)">
+    <g id="_78312156-295a-4869-8a56-a8039ce07175" data-name="78312156-295a-4869-8a56-a8039ce07175" transform="translate(1382 1335)" fill="#352157" stroke="#dfdfdf" stroke-width="0.3">
+      <rect width="383" height="637" rx="19" stroke="none"/>
+      <rect x="0.15" y="0.15" width="382.7" height="636.7" rx="18.85" fill="none"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_64)">
+      <line id="Line_64-2" data-name="Line 64" x1="113.688" y2="113.688" transform="translate(269.31 369)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_65)">
+      <line id="Line_65-2" data-name="Line 65" x2="49.311" y2="44.516" transform="translate(220 438.17)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_66)">
+      <line id="Line_66-2" data-name="Line 66" x1="113" y2="113" transform="translate(269.88 416)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_67)">
+      <line id="Line_67-2" data-name="Line 67" x1="117.113" y2="117.113" transform="translate(265.89 464.2)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_68)">
+      <line id="Line_68-2" data-name="Line 68" x2="49.311" y2="44.516" transform="translate(220 484.74)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_69)">
+      <line id="Line_69-2" data-name="Line 69" x2="99.991" y2="90.403" transform="translate(165.9 490.91)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_70)">
+      <line id="Line_70-2" data-name="Line 70" x1="55.501" y2="57.757" transform="translate(164.5 484.74)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_71)">
+      <line id="Line_71-2" data-name="Line 71" x1="29.792" y2="27.395" transform="translate(239.86 529.26)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_72)">
+      <line id="Line_72-2" data-name="Line 72" x1="113" y2="114" transform="translate(269.88 521)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_73)">
+      <line id="Line_73-2" data-name="Line 73" x2="103.812" y2="92.229" transform="translate(165.5 542.5)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 1382, 1335)" filter="url(#Line_74)">
+      <line id="Line_74-2" data-name="Line 74" x1="55" y2="54" transform="translate(165.5 437.5)" fill="rgba(0,0,0,0)" stroke="#b511ac" stroke-width="2"/>
+    </g>
+    <g id="Group_417" data-name="Group 417">
+      <ellipse id="Ellipse_183" data-name="Ellipse 183" cx="9" cy="8.5" rx="9" ry="8.5" transform="translate(1411 1857)" fill="#940791"/>
+      <circle id="Ellipse_184" data-name="Ellipse 184" cx="7" cy="7" r="7" transform="translate(1413 1880)" fill="#940791"/>
+      <circle id="Ellipse_185" data-name="Ellipse 185" cx="5" cy="5" r="5" transform="translate(1415 1899)" fill="#940791"/>
+      <circle id="Ellipse_186" data-name="Ellipse 186" cx="3.5" cy="3.5" r="3.5" transform="translate(1417 1915)" fill="#940791"/>
+      <circle id="Ellipse_187" data-name="Ellipse 187" cx="2.46" cy="2.46" r="2.46" transform="translate(1419.915 1933.443) rotate(-132)" fill="#940791"/>
+      <circle id="Ellipse_183-2" data-name="Ellipse 183" cx="8.786" cy="8.786" r="8.786" transform="translate(1411 1832.23)" fill="#940791"/>
+      <circle id="Ellipse_184-2" data-name="Ellipse 184" cx="7.029" cy="7.029" r="7.029" transform="translate(1413.108 1812.55)" fill="#940791"/>
+      <circle id="Ellipse_185-2" data-name="Ellipse 185" cx="4.92" cy="4.92" r="4.92" transform="translate(1415.217 1797.087)" fill="#940791"/>
+      <circle id="Ellipse_186-2" data-name="Ellipse 186" cx="3.514" cy="3.514" r="3.514" transform="translate(1416.623 1784.436)" fill="#940791"/>
+      <circle id="Ellipse_187-2" data-name="Ellipse 187" cx="2.46" cy="2.46" r="2.46" transform="translate(1423.571 1776.17) rotate(132)" fill="#940791"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+.engine {
+  position: relative;
+  background-color: #191536;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 5% 0;
+  @media (max-width:800px) {
+   display: flex;
+   flex-direction:column;
+   padding: 0 2.5%;
+  }
+  .left-engine {
+    width: 50%;
+    @media (max-width:800px) {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin: 5% 0;
+    }
+    .circle {
+      width: max(55px, 4.1vw);
+      height: max(55px, 4vw);
+      border-radius: 50%;
+      background-color: #2d2950;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .img1 {
+      content: url("../../assets/engine/Subtraction\ 21.svg");
+      width: max(25px, 1.5vw);
+    }
+    h1 {
+      font-size: max(22px, 2.5vw);
+      margin-top: max(10px, 1vw);
+    }
+    p {
+      font-size: max(13px, 1vw);
+      margin: max(15px, 2vw) 0;
+      width: 70%;
+      @media (max-width:1000px) {
+        width: 90%;
+      }
+      @media (max-width:800px) {
+        width: 100%;
+      }
+    }
+  }
+  .right-engine {
+    width: 50%;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    @media (max-width:800px) {
+        margin-top: 7.5%;
+      }
+    @media (max-width:700px) {
+        width: 80%;
+      }
+      @media (max-width:500px) {
+        width: 100%;
+        margin-top: 10%;
+      }
+    .bg1 {
+      content: url("../../assets/engine/7e4dcc56-56d3-40fb-bc36-943e56d09aac.svg");
+      width: max(270px,35vw);
+      position: relative;
+    }
+    .shadow {
+    content: url('../../assets/engine/Path\ 460.svg');
+      height: 100%;
+      position: absolute;
+      top: 0;
+      right: 0;
+      z-index: 1;
+    }
+    .character{
+        content: url('../../assets/engine/blue_hair_boy\ \(1\).svg');
+        width:max(215px,28vw);
+        position: absolute;
+        top:-12%;
+        right: 15%;
+        z-index: 2;
+    }
+  }
+}

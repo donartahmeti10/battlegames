@@ -1,0 +1,449 @@
+nav .nav-megamenu {
+  position: fixed;
+  background: #060411;
+  top: 4.5vw;
+  overflow: hidden;
+  display: none;
+  justify-content: space-between;
+  @media (max-width:1700px) {
+    top: 4.5vw;
+  }
+  @media (max-width:1500px) {
+    top: 4.7vw;
+  }
+  @media (max-width:1300px) {
+    top: 5.2vw;
+  }
+  @media (max-width:1200px) {
+    top: 5.4vw;
+  }
+  @media (max-width:1100px) {
+    top: 6vw;
+  }
+}
+nav .studio-megamenu {
+  width: 100%;
+  left: 0%;
+  padding: max(25px, 3vw) 30% max(15px, 2vw) max(15px, 5vw);
+  @media (max-width: 1200px) {
+    padding: max(25px, 3vw) 25% max(15px, 2vw) max(15px, 5vw);
+  }
+  .left-studio {
+    width: 30%;
+    .image {
+      content: url("../../../assets/megamenu/pc.jpg");
+      width: max(70px, 22vw);
+      border-radius: 15px;
+    }
+    .btn3 {
+      background: #2c2a37;
+      z-index: 3;
+      color: #ceccd4;
+      font-size: max(11px, 0.8vw);
+      border-radius: max(20px, 1.5vw);
+      font-weight: 400;
+      padding: max(8px, 0.7vw) max(20px, 1.8vw) max(8px, 0.7vw);
+      overflow: hidden;
+      border: 1px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10%;
+      cursor: pointer;
+    }
+  }
+  .right-studio {
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    @media (max-width: 1200px) {
+      width: 60%;
+    }
+    h4 {
+      font-size: max(13px, 0.9vw);
+      margin-bottom: max(20px, 2vw);
+      font-weight: 400;
+      color: #ceccd4;
+      cursor: pointer;
+    }
+    li {
+      font-size: max(11px, 0.85vw);
+      margin-top: max(10px, 1.3vw);
+      color: #ceccd4;
+      cursor: pointer;
+
+    }
+  }
+}
+
+nav .games-megamenu {
+  width: 100%;
+  left: 0;
+  padding: max(25px, 3vw);
+  .btn3 {
+    background: #2c2a37;
+    z-index: 3;
+    color: #ceccd4;
+    font-size: max(11px, 0.8vw);
+    border-radius: max(20px, 1.5vw);
+    font-weight: 400;
+    padding: max(8px, 0.7vw) max(20px, 1.8vw) max(8px, 0.7vw);
+    overflow: hidden;
+    border: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 7%;
+    cursor: pointer;
+  }
+  .left-gm {
+    width: 50%;
+    .boxes-gm {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+    .box-gm {
+      width: max(70px, 17vw);
+      height: max(50px, 7vw);
+      background-color: #17132e;
+      border-radius: 15px;
+      border: 1px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0 2.3rem;
+      position: relative;
+      padding: max(15px, 1vw);
+      cursor: pointer;
+      @media (max-width:1555px) {
+        gap: 0 1.4rem;
+      }
+      @media (max-width:1400px) {
+        width: max(70px, 19vw);
+      height: max(50px, 8vw);
+      }
+      @media (max-width:1150px) {
+        gap: 0 0.8rem;
+      }
+      p{
+        font-size: max(12px,.8vw);
+        cursor: pointer;
+      }
+      .bg1 {
+        content: url("../../../assets/megamenu/bg1.svg");
+        width: max(50px, 9vw);
+        height: max(40px, 5.5vw);
+      }
+      .img1 {
+        content: url("../../../assets/megamenu/Blademaster.svg");
+        width: max(50px, 9.5vw);
+        height: max(40px, 6.5vw);
+        position: absolute;
+        top: 3%;
+        left: 2%;
+      }
+      .bg2 {
+        content: url("../../../assets/megamenu/Scroll\ Group\ 4.svg");
+        width: max(50px, 9vw);
+        height: max(40px, 5.5vw);
+      }
+      .img2 {
+        content: url("../../../assets/megamenu/wing.svg");
+        width: max(50px, 9.5vw);
+        height: max(40px, 6.5vw);
+        position: absolute;
+        top: 5%;
+        left: 8%;
+      }
+      .bg3 {
+        content: url("../../../assets/megamenu/Scroll\ Group\ 3.svg");
+        width: max(50px, 9vw);
+        height: max(40px, 5.5vw);
+      }
+      .img3 {
+        content: url("../../../assets/megamenu/full_body_portrait-removebg-preview.svg");
+        width: max(50px, 9.5vw);
+        height: max(40px, 6vw);
+        position: absolute;
+        top: 9%;
+        left: 0%;
+      }
+      .bg4 {
+        content: url("../../../assets/megamenu/Scroll\ Group\ 1.svg");
+        width: max(50px, 9vw);
+        height: max(40px, 5.5vw);
+      }
+      .img4 {
+        content: url("../../../assets/megamenu/game\ character\ 4.svg");
+        width: max(50px, 9.5vw);
+        height: max(40px, 5.7vw);
+        position: absolute;
+        top: 9%;
+        left: 0%;
+      }
+    }
+  }
+  .right-gm {
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 5%;
+    h4 {
+      font-size: max(13px, 0.9vw);
+      margin-bottom: max(20px, 2vw);
+      font-weight: 400;
+      color: #ceccd4;
+      cursor: pointer;
+    }
+    li {
+      font-size: max(11px, 0.85vw);
+      margin-top: max(10px, 1.3vw);
+      color: #ceccd4;
+      cursor: pointer;
+    }
+  }
+}
+
+nav .resources-megamenu{
+  width: 100%;
+  left: 0;
+  padding: max(25px, 3vw);
+  .left-res{
+    width: 50%;
+    margin-left: 5%;
+    .pc{
+      content: url('../../../assets/megamenu/mobile.png');
+      width: max(100px,25vw);
+    }
+  }
+  .right-res{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    margin-right: 23%;
+    @media (max-width:1300px) {
+      margin-right: 18%;
+    }
+    h4 {
+      font-size: max(13px, 0.9vw);
+      margin-bottom: max(20px, 2vw);
+      font-weight: 400;
+      color: #ceccd4;
+    }
+    li {
+      font-size: max(11px, 0.85vw);
+      margin-top: max(10px, 1.3vw);
+      color: #ceccd4;
+    }
+  }
+}
+
+nav .community-megamenu{
+  width: 100%;
+  left: 0;
+  padding: max(25px, 3vw)  max(25px, 8vw);
+.left-community{
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  h3{
+    font-size: max(13px, 0.9vw);
+    margin-bottom: max(20px, 2vw);
+    font-weight: 400;
+    color: #ceccd4;
+    cursor: pointer;
+  }
+  span, small{
+    font-size: max(13px,.8vw);
+    color: #ceccd4;
+    margin-bottom: max(13px,1vw);
+    cursor: pointer;
+  }
+}
+.right-community{
+  width: 75%;
+  h3{
+    font-size: max(13px, 0.9vw);
+    margin-bottom: max(20px, 2vw);
+    font-weight: 400;
+    color: #ceccd4;
+    cursor: pointer;
+  }
+  .boxes-community{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    p{
+      font-size: max(13px,.8vw);
+      cursor: pointer;
+    }
+  }
+  .box-community{
+    width: max(70px,8.5vw);
+    height: max(70px,7vw);
+    background-color: #181623;
+    border: 1px solid #ceccd4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    margin-bottom: max(10px,2vw);
+    cursor: pointer;
+    &:hover svg{
+      color: #Fff;
+    }
+    svg{
+      color: #B5B1D2;
+      font-size: max(20px,3vw);
+    }
+  }
+}
+}
+
+nav .market-megamenu{
+  width: 100%;
+  left: 0;
+  padding: max(25px, 3vw) max(15px, 1.5vw)  max(25px, 3vw) max(25px, 5vw);
+  .left-market{
+    width: 25%;
+    @media (max-width:1250px) {
+      width: 20%;
+    }
+    .bg1 {
+      content: url("../../../assets/megamenu/bg.png");
+      width: max(70px, 15vw);
+      border-radius: 15px;
+    }
+    .btn3 {
+      background: #2c2a37;
+      z-index: 3;
+      color: #ceccd4;
+      font-size: max(11px, 0.8vw);
+      border-radius: max(20px, 1.5vw);
+      font-weight: 400;
+      padding: max(8px, 0.7vw) max(20px, 1.8vw) max(8px, 0.7vw);
+      overflow: hidden;
+      border: 1px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 15%;
+      cursor: pointer;
+    }
+  }
+  .right-market{
+    width: 75%;
+    @media (max-width:1250px) {
+      width: 80%;
+    }
+    .market{
+      display: flex;
+      gap: 2rem;
+    }
+    .line1{
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      h3 {
+        font-size: max(13px, 0.9vw);
+        font-weight: 400;
+        color: #ceccd4;
+        cursor: pointer;
+      }
+    }
+    .box{
+      width: max(70px,22vw);
+      height: max(40px,6vw);
+      background-color: transparent;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      padding: max(10px,1vw);
+      gap: 0 2rem;
+      @media (max-width:1320px) {
+        gap: 0 1rem;
+      }
+      @media (max-width:1150px) {
+        width: max(70px,23vw);
+        height: max(40px,6vw);
+      }
+      &:hover{
+        background-color:#1A1825 ;
+        .img1, .img2{
+          transform: scale(1.10);
+          transition: .3s ease-in-out;
+        }
+      }
+      .img1{
+        content: url('../../../assets/marketplace/Scroll\ Group\ 1.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+      .right-box{
+        display: flex;
+        flex-direction: column;
+        gap: .5vw 0;
+        color: #ceccd4;
+        h2{
+          font-size: max(12px,.9vw);
+          cursor: pointer;
+        }
+        small{
+          font-size: max(10px,.7vw);
+          font-weight: 300;
+          cursor: pointer;
+        }
+        span{
+          font-size: max(13px,.85vw);
+          cursor: pointer;
+        }
+      }
+      .img2{
+        content: url('../../../assets/marketplace/2-removebg-preview.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+      .img3{
+        content: url('../../../assets/marketplace/3-removebg-preview.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+      .img4{
+        content: url('../../../assets/marketplace/5.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+      .img5{
+        content: url('../../../assets/marketplace/4.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+      .img6{
+        content: url('../../../assets/marketplace/6.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+      .img7{
+        content: url('../../../assets/marketplace/isometric\ war\ factory.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+      .img8{
+        content: url('../../../assets/marketplace/fox.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+      .img9{
+        content: url('../../../assets/marketplace/Detailed\ isometric\ deforestation.svg');
+        width: max(30px,5vw);
+        transition: .3s ease-in-out;
+      }
+    }
+  }
+}

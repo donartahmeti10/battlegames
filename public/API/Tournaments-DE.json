@@ -1,0 +1,161 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "image": "/Images/tournaments/bg1.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/xbox.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "37.273 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "2",
+        "hours": "STUNDEN",
+        "number3": "40",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "400"
+      },
+      {
+        "image": "/Images/tournaments/bg2.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/windows.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "98.432 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "1",
+        "hours": "STUNDEN",
+        "number3": "32",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "950"
+      },
+      {
+        "image": "/Images/tournaments/bg3.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/windows.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "98.432 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "1",
+        "hours": "STUNDEN",
+        "number3": "32",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "950"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "image": "/Images/tournaments/bg1.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/xbox.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "37.273 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "2",
+        "hours": "STUNDEN",
+        "number3": "40",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "400"
+      },
+      {
+        "image": "/Images/tournaments/bg2.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/windows.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "98.432 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "1",
+        "hours": "STUNDEN",
+        "number3": "32",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "950"
+      },
+      {
+        "image": "/Images/tournaments/bg3.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/windows.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "98.432 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "1",
+        "hours": "STUNDEN",
+        "number3": "32",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "950"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "image": "/Images/tournaments/bg1.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/xbox.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "37.273 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "2",
+        "hours": "STUNDEN",
+        "number3": "40",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "400"
+      },
+      {
+        "image": "/Images/tournaments/bg2.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/windows.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "98.432 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "1",
+        "hours": "STUNDEN",
+        "number3": "32",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "950"
+      },
+      {
+        "image": "/Images/tournaments/bg3.webp",
+        "title": "Kampfarena: Schach",
+        "play": "/Images/tournaments/windows.webp",
+        "person": "/Images/tournaments/user.webp",
+        "active": "98.432 aktive Spieler",
+        "starting": "START IN:",
+        "number1": "0",
+        "days": "TAGE",
+        "number2": "1",
+        "hours": "STUNDEN",
+        "number3": "32",
+        "mins": "MINUTEN",
+        "trophy": "/Images/tournaments/trophy.webp",
+        "score": "950"
+      }
+    ]
+  }
+]

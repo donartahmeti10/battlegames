@@ -1,0 +1,110 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/top-games/gta.webp",
+        "title": "Lojë aksioni",
+        "game": "Grand Theft Auto V: Premium Edition",
+        "price":"$29.99",
+        "button": "BLEJ TANI"
+      },
+      {
+        "img": "/Images/top-games/scroll.webp",
+        "title": "Lojë aksioni",
+        "game": "Apex Legends: Revelry.",
+        "price":"Falas",
+        "button": "LUAJ TANI"
+      },
+      {
+        "img": "/Images/top-games/image2.webp",
+        "title": "Lojë aksioni",
+        "game": "Monster Arena: World",
+        "discount":"$39.99",
+        "item":"Price",
+        "price1":"$29.99",
+        "percent":"-50%",
+        "button": "BLEJ TANI"
+      },
+      {
+        "img": "/Images/top-games/image3.webp",
+        "title": "Lojë aksioni",
+        "game": "Age of Wonders 4",
+        "price":"$49.99",
+        "button": "LUAJ TANI"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/top-games/gta.webp",
+        "title": "Lojë aksioni",
+        "game": "Grand Theft Auto V: Premium Edition",
+        "price":"$29.99",
+        "button": "BLEJ TANI"
+      },
+      {
+        "img": "/Images/top-games/scroll.webp",
+        "title": "Lojë aksioni",
+        "game": "Apex Legends: Revelry.",
+        "price":"Falas",
+        "button": "LUAJ TANI"
+      },
+      {
+        "img": "/Images/top-games/image2.webp",
+        "title": "Lojë aksioni",
+        "game": "Monster Arena: World",
+        "discount":"$39.99",
+        "item":"Price",
+        "price1":"$29.99",
+        "percent":"-50%",
+        "button": "BLEJ TANI"
+      },
+      {
+        "img": "/Images/top-games/image3.webp",
+        "title": "Lojë aksioni",
+        "game": "Age of Wonders 4",
+        "price":"$49.99",
+        "button": "LUAJ TANI"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/top-games/gta.webp",
+        "title": "Lojë aksioni",
+        "game": "Grand Theft Auto V: Premium Edition",
+        "price":"$29.99",
+        "button": "BLEJ TANI"
+      },
+      {
+        "img": "/Images/top-games/scroll.webp",
+        "title": "Lojë aksioni",
+        "game": "Apex Legends: Revelry.",
+        "price":"Falas",
+        "button": "LUAJ TANI"
+      },
+      {
+        "img": "/Images/top-games/image2.webp",
+        "title": "Lojë aksioni",
+        "game": "Monster Arena: World",
+        "discount":"$39.99",
+        "item":"Price",
+        "price1":"$29.99",
+        "percent":"-50%",
+        "button": "BLEJ TANI"
+      },
+      {
+        "img": "/Images/top-games/image3.webp",
+        "title": "Lojë aksioni",
+        "game": "Age of Wonders 4",
+        "price":"$49.99",
+        "button": "LUAJ TANI"
+      }
+    ]
+  }
+]

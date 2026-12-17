@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.313" height="869" viewBox="0 0 330.313 869">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1" y1="0.5" x2="0.311" y2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e3a4ec"/>
+      <stop offset="1" stop-color="#1f0e50"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_398" data-name="Group 398" transform="translate(0)">
+    <path id="multiple_game_characters" data-name="multiple game characters" d="M-98.394,0l227.6,431.316L-98.394,869,134.64,431.316Z" transform="translate(98.394)" fill="url(#linear-gradient)"/>
+    <path id="multiple_game_characters-2" data-name="multiple game characters" d="M-98.394,0l227.6,431.316L-98.394,869,134.64,431.316Z" transform="translate(148.674)" opacity="0.32" fill="url(#linear-gradient)"/>
+    <path id="multiple_game_characters-3" data-name="multiple game characters" d="M-98.394,0l227.6,431.316L-98.394,869,134.64,431.316Z" transform="translate(195.674)" opacity="0.12" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.034" height="869" viewBox="0 0 233.034 869">
+  <defs>
+    <linearGradient id="linear-gradient" y1="0.5" x2="0.689" y2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e3a4ec"/>
+      <stop offset="1" stop-color="#1f0e50"/>
+    </linearGradient>
+  </defs>
+  <path id="multiple_game_characters" data-name="multiple game characters" d="M134.64,0-86.655,431.316,134.64,869-98.394,431.316Z" transform="translate(98.394)" fill="url(#linear-gradient)"/>
+</svg>

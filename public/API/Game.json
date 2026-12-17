@@ -1,0 +1,89 @@
+[
+    {
+        "cls":"tab1",
+        "items": [
+            {
+                "image": "/Images/exploreImg/case.webp",
+                "title":"RAW V2",
+                "play":"Counter Strike: Global Offensive",
+                "price":"$5.99"
+            },
+            {
+                "image": "/Images/exploreImg/axe.webp",
+                "title":"Bata Axe",
+                "play":"War Arena: Titan Wars",
+                "price":"$15.99"
+            },
+            {
+                "image": "/Images/exploreImg/space.webp",
+                "title":"Space Shooting Spacecraft",
+                "play":"Silent Space",
+                "price":"$160.00"
+            },
+            {
+                "image": "/Images/exploreImg/key.webp",
+                "title":"Secret Door Game Key",
+                "play":"Battle Arena: Chess",
+                "price":"$25.00"
+            }
+        ]
+    },
+    {
+        "cls":"tab1",
+        "items": [
+            {
+                "image": "/Images/exploreImg/case.webp",
+                "title":"RAW V2",
+                "play":"Counter Strike: Global Offensive",
+                "price":"$5.99"
+            },
+            {
+                "image": "/Images/exploreImg/axe.webp",
+                "title":"Bata Axe",
+                "play":"War Arena: Titan Wars",
+                "price":"$15.99"
+            },
+            {
+                "image": "/Images/exploreImg/space.webp",
+                "title":"Space Shooting Spacecraft",
+                "play":"Silent Space",
+                "price":"$160.00"
+            },
+            {
+                "image": "/Images/exploreImg/key.webp",
+                "title":"Secret Door Game Key",
+                "play":"Battle Arena: Chess",
+                "price":"$25.00"
+            }
+        ]
+    },
+    {
+        "cls":"tab1",
+        "items": [
+            {
+                "image": "/Images/exploreImg/case.webp",
+                "title":"RAW V2",
+                "play":"Counter Strike: Global Offensive",
+                "price":"$5.99"
+            },
+            {
+                "image": "/Images/exploreImg/axe.webp",
+                "title":"Bata Axe",
+                "play":"War Arena: Titan Wars",
+                "price":"$15.99"
+            },
+            {
+                "image": "/Images/exploreImg/space.webp",
+                "title":"Space Shooting Spacecraft",
+                "play":"Silent Space",
+                "price":"$160.00"
+            },
+            {
+                "image": "/Images/exploreImg/key.webp",
+                "title":"Secret Door Game Key",
+                "play":"Battle Arena: Chess",
+                "price":"$25.00"
+            }
+        ]
+    }
+]

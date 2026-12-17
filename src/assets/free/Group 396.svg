@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1948.914" height="788.43" viewBox="0 0 1948.914 788.43">
+  <defs>
+    <filter id="Line_21" x="0.5" y="0" width="185.414" height="186.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_22" x="166.537" y="100.965" width="91.34" height="85.484" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-2"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_23" x="0" y="68" width="185.414" height="186.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-3"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-3"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_24" x="0.5" y="139" width="190.414" height="191.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-4"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-4"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_25" x="166.537" y="168.965" width="91.34" height="85.484" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-5"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-5"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_26" x="171.536" y="177.965" width="165.341" height="152.483" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-6"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-6"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_27" x="238.524" y="168.977" width="187.366" height="177.461" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-7"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-7"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_28" x="166.03" y="233.971" width="62.854" height="60.473" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-8"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-8"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_29" x="0" y="222" width="185.414" height="186.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-9"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-9"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_30" x="166.549" y="186.954" width="249.316" height="221.506" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-10"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-10"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_31" x="237.516" y="100.984" width="402.382" height="386.446" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-11"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-11"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_34" x="620" y="148.5" width="185.414" height="186.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-12"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-12"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_35" x="614.5" y="219.5" width="190.414" height="191.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-13"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-13"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_36" x="518.544" y="224.958" width="120.326" height="109.997" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-14"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-14"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_37" x="395.526" y="186.975" width="238.361" height="223.965" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-15"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-15"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_38" x="619.999" y="221.501" width="263.417" height="265.411" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-16"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-16"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_39" x="406.541" y="224.961" width="132.333" height="121.491" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-17"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-17"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_43" x="1763" y="301" width="185.414" height="186.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-18"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-18"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_44" x="1691.037" y="401.965" width="91.34" height="85.484" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-19"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-19"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_45" x="1763.5" y="369" width="185.414" height="186.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-20"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-20"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_46" x="1758" y="440" width="190.414" height="191.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-21"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-21"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_47" x="1691.037" y="469.965" width="91.34" height="85.484" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-22"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-22"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_48" x="1612.036" y="478.965" width="165.341" height="152.483" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-23"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-23"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_49" x="1523.024" y="469.977" width="187.365" height="177.461" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-24"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-24"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_50" x="1720.03" y="534.971" width="62.854" height="60.473" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-25"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-25"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_51" x="1763.5" y="523" width="185.414" height="186.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-26"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-26"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_52" x="1533.049" y="487.954" width="249.316" height="221.506" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-27"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-27"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_53" x="1309.016" y="401.984" width="402.382" height="386.446" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-28"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-28"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_54" x="1143.5" y="449.5" width="185.414" height="186.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-29"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-29"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_55" x="1144" y="520.5" width="190.414" height="191.414" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-30"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-30"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_56" x="1310.044" y="525.958" width="120.326" height="109.997" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-31"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-31"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_57" x="1315.026" y="487.975" width="238.361" height="223.965" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-32"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-32"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_58" x="1069.491" y="521.009" width="259.433" height="266.896" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-33"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-33"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="Line_59" x="1410.041" y="525.961" width="132.333" height="121.491" filterUnits="userSpaceOnUse">
+      <feOffset dy="10" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-34"/>
+      <feFlood flood-opacity="0.439"/>
+      <feComposite operator="in" in2="blur-34"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_396" data-name="Group 396" transform="translate(18.707 301.707)">
+    <g id="Group_397" data-name="Group 397" transform="translate(-9 -301)">
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_21)">
+        <line id="Line_21-2" data-name="Line 21" x2="166" y2="166" transform="translate(10.21 0.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_22)">
+        <line id="Line_22-2" data-name="Line 22" x1="72" y2="65" transform="translate(176.21 101.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_23)">
+        <line id="Line_23-2" data-name="Line 23" x2="166" y2="166" transform="translate(9.71 68.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_24)">
+        <line id="Line_24-2" data-name="Line 24" x2="171" y2="171" transform="translate(10.21 139.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_25)">
+        <line id="Line_25-2" data-name="Line 25" x1="72" y2="65" transform="translate(176.21 169.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_26)">
+        <line id="Line_26-2" data-name="Line 26" x1="146" y2="132" transform="translate(181.21 178.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_27)">
+        <line id="Line_27-2" data-name="Line 27" x2="168" y2="157" transform="translate(248.21 169.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_28)">
+        <line id="Line_28-2" data-name="Line 28" x2="43.5" y2="40" transform="translate(175.71 234.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_29)">
+        <line id="Line_29-2" data-name="Line 29" x2="166" y2="166" transform="translate(9.71 222.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_30)">
+        <line id="Line_30-2" data-name="Line 30" x1="230" y2="201" transform="translate(176.21 187.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_31)">
+        <line id="Line_31-2" data-name="Line 31" x2="383" y2="366" transform="translate(247.21 101.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_34)">
+        <line id="Line_34-2" data-name="Line 34" x1="166" y2="166" transform="translate(629.71 149.21)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_35)">
+        <line id="Line_35-2" data-name="Line 35" x1="171" y2="171" transform="translate(624.21 220.21)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_36)">
+        <line id="Line_36-2" data-name="Line 36" x2="101" y2="89.5" transform="translate(528.21 225.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_37)">
+        <line id="Line_37-2" data-name="Line 37" x2="219" y2="203.5" transform="translate(405.21 187.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_38)">
+        <line id="Line_38-2" data-name="Line 38" x1="244" y2="245" transform="translate(629.71 222.21)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+      <g transform="matrix(1, 0, 0, 1, -9.71, -0.71)" filter="url(#Line_39)">
+        <line id="Line_39-2" data-name="Line 39" x1="113" y2="101" transform="translate(416.21 225.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+      </g>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_43)">
+      <line id="Line_43-2" data-name="Line 43" x1="166" y2="166" transform="translate(1772.71 301.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_44)">
+      <line id="Line_44-2" data-name="Line 44" x2="72" y2="65" transform="translate(1700.71 402.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_45)">
+      <line id="Line_45-2" data-name="Line 45" x1="166" y2="166" transform="translate(1773.21 369.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_46)">
+      <line id="Line_46-2" data-name="Line 46" x1="171" y2="171" transform="translate(1767.71 440.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_47)">
+      <line id="Line_47-2" data-name="Line 47" x2="72" y2="65" transform="translate(1700.71 470.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_48)">
+      <line id="Line_48-2" data-name="Line 48" x2="146" y2="132" transform="translate(1621.71 479.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_49)">
+      <line id="Line_49-2" data-name="Line 49" x1="168" y2="157" transform="translate(1532.71 470.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_50)">
+      <line id="Line_50-2" data-name="Line 50" x1="43.5" y2="40" transform="translate(1729.71 535.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_51)">
+      <line id="Line_51-2" data-name="Line 51" x1="166" y2="166" transform="translate(1773.21 523.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_52)">
+      <line id="Line_52-2" data-name="Line 52" x2="230" y2="201" transform="translate(1542.71 488.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_53)">
+      <line id="Line_53-2" data-name="Line 53" x1="383" y2="366" transform="translate(1318.71 402.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_54)">
+      <line id="Line_54-2" data-name="Line 54" x2="166" y2="166" transform="translate(1153.21 450.21)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_55)">
+      <line id="Line_55-2" data-name="Line 55" x2="171" y2="171" transform="translate(1153.71 521.21)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_56)">
+      <line id="Line_56-2" data-name="Line 56" x1="101" y2="89.5" transform="translate(1319.71 526.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_57)">
+      <line id="Line_57-2" data-name="Line 57" x1="219" y2="203.5" transform="translate(1324.71 488.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_58)">
+      <line id="Line_58-2" data-name="Line 58" x2="240" y2="246.5" transform="translate(1079.21 521.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -18.71, -301.71)" filter="url(#Line_59)">
+      <line id="Line_59-2" data-name="Line 59" x2="113" y2="101" transform="translate(1419.71 526.71)" fill="rgba(0,0,0,0)" stroke="#2c264d" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

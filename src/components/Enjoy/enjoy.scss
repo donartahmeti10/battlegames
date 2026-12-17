@@ -1,0 +1,180 @@
+.enjoy-container{
+    position: relative;
+    width: 100%;
+    padding: 0 4% 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5%;
+    .shadow-enjoy{
+        content: url('../../assets/free/Group\ 396.svg');
+        position: absolute;
+        width: 100%;
+        top: 0;
+        left: 0;
+        z-index: 0;
+    }
+    .enjoy{
+        width: 100%;
+        background-color: #1F1C31;
+        border: 1px solid #fff;
+        border-radius: max(15px,1vw);
+        padding: 2.5% 0% 7% 5%;
+        z-index: 1;
+        display: flex;
+        justify-content: space-between;
+        @media (max-width:1300px) {
+            padding: 2.5% 0% 30% 5%;
+        }
+        @media (max-width:1150px) {
+          width: 100%;
+          padding: 2.5% 0% 35% 5%;
+        }
+        @media (max-width:1000px) {
+            display: flex;
+            flex-direction: column;
+            padding: 2.5% 2.5% 25% 5%;
+        }
+        @media (max-width:790px) {
+            padding: 2.5% 2.5% 35% 5%;
+        }
+        @media (max-width:700px) {
+            padding: 2.5% 2.5% 120% 5%;
+        }
+        @media (max-width:510px) {
+            padding: 2.5% 2.5% 135% 5%;
+        }
+        @media (max-width:480px) {
+            padding: 2.5% 2.5% 145% 5%;
+        }
+        @media (max-width:440px) {
+            padding: 2.5% 2.5% 165% 5%;
+        }
+        @media (max-width:380px) {
+            padding: 2.5% 2.5% 190% 5%;
+        }
+        @media (max-width:340px) {
+            padding: 2.5% 2.5% 210% 5%;
+        }
+        .left-enjoy{
+            width: 45%;
+            margin-top: 3%;
+            @media (max-width:1000px) {
+              width: 100%;
+              text-align: center;
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              align-items: center;
+            }
+            h1{
+                font-size: max(16px,2.3vw);
+                font-weight: 700;
+            }
+            p{
+                font-size: max(13px,1vw);
+                font-weight: 400;
+                margin: max(15px,2vw) 0;
+            }
+            .btnn {
+                background:transparent;
+                color: #fff;
+                font-size: max(11px, 0.8vw);
+                border-radius: max(20px, 1.5vw);
+                font-weight: 400;
+                padding: max(8px, 0.8vw) max(13px, 1.2vw) max(8px, 0.8vw);
+                overflow: hidden;
+                border: 1px solid #fff;
+                display: flex;
+                align-items: center;
+              }
+        }
+        .right-enjoy{
+            width: 50%;
+            margin-left: 15%;
+            @media (max-width:1000px) {
+              margin: auto;
+              }
+            .img1{
+                content: url('../../assets/free/_Group_\ \(40\).svg');
+                width: 85%;
+            }
+        }
+        .cards-enjoy{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            position: absolute;
+            bottom: 0;
+            width: 85%;
+            height: 45%;
+            @media (max-width:1300px) {
+                grid-template-columns: repeat(2, 1fr);
+                bottom: 15%;
+                justify-items: center; 
+            }
+            @media (max-width:1150px) {
+                grid-template-columns: repeat(2, 1fr);
+                width: 83%;
+            }
+            // @media (max-width:1000px) {
+            //     grid-template-columns: repeat(2, 1fr);
+            //     width: 83%;
+            // }
+            @media (max-width:700px) {
+                grid-template-columns: repeat(1, 1fr);
+                width: 80%;
+                bottom: 35%;
+            }
+            @media (max-width:440px) {
+                bottom: 33%;
+            }
+            @media (max-width:340px) {
+                bottom: 32%;
+            }
+            .card-enjoy{
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 2.5% 10% 2.5% 2.5% ;
+                background-color: #181529;
+                border-radius: max(10px,1vw);
+            .image1{
+                content: url('../../assets/free/Gun.svg');
+                width: 55%;
+            }
+            .image2{
+                content: url('../../assets/free/image.svg');
+                width: 55%;
+            }
+            .image3{
+                content: url('../../assets/free/glymber\ 2.svg');
+                width: 55%;
+            }
+            .image4{
+                content: url('../../assets/free/7e4dcc56-56d3-40fb-bc36-943e56d09aac.svg');
+                width: 55%;
+            }
+            .right-card{
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                margin-left: 8%;
+                white-space: nowrap;
+                span{
+                    font-size: max(13px,1vw);
+                    margin-bottom: max(10px,.8vw);
+                }
+                small{
+                    font-size: max(12px,.8vw);
+                    color: #C7C4C4;
+                }
+            }
+            }
+            
+        }
+    }
+}

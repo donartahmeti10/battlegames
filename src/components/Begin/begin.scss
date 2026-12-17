@@ -1,0 +1,387 @@
+.begin-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 10% 0;
+  overflow: hidden;
+  @media (max-width: 1000px) {
+    display: flex;
+    flex-direction: column;
+  }
+  .lines{
+    content: url('../../assets/game/Group\ 398.svg');
+    position: absolute;
+    left: -13%;
+    bottom: -30%;
+    width: max(150px,18vw);
+    @media (max-width:1000px) {
+      bottom: 0%;
+    }
+    @media (max-width:600px) {
+      bottom: 0%;
+      left: -15%;
+    }
+    @media (max-width:500px) {
+     display: none;
+    }
+  }
+  .left-begin {
+    width: 35%;
+    padding-left: 4%;
+    @media (max-width: 1000px) {
+      margin-top: 55%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+      padding: 0 2.5%;
+    }
+    @media (max-width: 600px) {
+      margin-top: 80%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+    }
+    h1 {
+      font-size: max(30px, 7vw);
+      line-height: 110%;
+      margin-bottom: max(10px, 3vw);
+    }
+    span {
+      font-size: max(15px, 1.2vw);
+      font-weight: 300;
+    }
+    .line {
+      display: flex;
+      align-items: center;
+      margin-top: max(10px, 3vw);
+      @media (max-width: 1000px) {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 0.2rem;
+        justify-content: center;
+      }
+      @media (max-width: 400px) {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+      }
+      .btn {
+        margin-right: max(4px, 0.4vw);
+        border: 0;
+        color: #fff;
+        font-size: max(10px, 0.85vw);
+        padding: max(10px, 1.1vw) max(25px, 2vw) max(10.5px, 1.1vw);
+        border-radius: max(30px, 3vw);
+      }
+      .email-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+        background: #1f1c31;
+        border: 1px solid #d1d1d1;
+        width: 55%;
+        border-radius: max(25px, 2vw);
+        @media (max-width:400px) {
+          width: 90%;
+        }
+      }
+      span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: max(12.5px, 1.15vw);
+        margin: 0 max(5px, 0.35vw) 0 max(1.3vw, 15px);
+        color: #fff;
+      }
+      input {
+        border: 0;
+        padding: 0 max(4.5px, 0.25vw);
+        background: none;
+        flex: 1;
+        height: max(35px, 3.3vw);
+        font-size: max(10px, 0.8vw);
+        color: #fff;
+        &::placeholder {
+          color: #a09fa7;
+        }
+        &:focus {
+          outline: none;
+        }
+      }
+    }
+  }
+  .right-begin {
+    width: 65%;
+    .bg1 {
+      content: url("../../assets/game/multiple\ game1.svg");
+      width: 60%;
+      position: absolute;
+      right: -1%;
+      top: 0;
+      z-index: 1;
+      @media (max-width: 1000px) {
+        width: 70%;
+      }
+      @media (max-width: 600px) {
+        width: 80%;
+        margin-top: 5%;
+      }
+      @media (max-width: 400px) {
+        width: 90%;
+      }
+    }
+    .bg1-shadow {
+      content: url("../../assets/game/multiple\ game\ characters.svg");
+      width: 55%;
+      position: absolute;
+      right: -1.2%;
+      top: 3.3%;
+      z-index: 2;
+      @media (max-width: 1000px) {
+        width: 63.6%;
+      }
+      @media (max-width: 600px) {
+        width: 72.8%;
+        margin-top: 4.6%;
+      }
+      @media (max-width: 400px) {
+        width: 81.6%;
+      }
+    }
+    .bg2 {
+      content: url("../../assets/game/Mask\ Group\ 8.svg");
+      width: 53%;
+      position: absolute;
+      right: 0%;
+      top: 5.5%;
+      z-index: 3;
+      @media (max-width: 1000px) {
+        width: 62%;
+        right: 0.8%;
+        top: 4%;
+      }
+      @media (max-width: 600px) {
+        width: 72%;
+        right: 0.8%;
+        top: 7.3%;
+      }
+      @media (max-width: 400px) {
+        width: 81%;
+        right: 1%;
+        top: 6.5%;
+      }
+    }
+    .line1 {
+      content: url("../../assets/game/multiple\ game\ characters1.svg");
+      width: 14.5%;
+      position: absolute;
+      right: 39%;
+      top: 0;
+      z-index: 2;
+      @media (max-width: 1000px) {
+        width: 17%;
+        right: 46.7%;
+      }
+      @media (max-width: 600px) {
+        width: 21%;
+        right: 52.5%;
+        top: 2%;
+      }
+      @media (max-width: 400px) {
+        width: 23.5%;
+        right: 59.4%;
+        top: 1.7%;
+      }
+    }
+    .bg-card1 {
+      content: url("../../assets/game/bg1.svg");
+      width: 20%;
+      position: absolute;
+      right: 41%;
+      top: 12%;
+      z-index: 0;
+      @media (max-width: 1000px) {
+        width: 25%;
+        right: 48%;
+        top: 7%;
+      }
+      @media (max-width: 600px) {
+        width: 28%;
+        right: 53%;
+        top: 8%;
+      }
+      @media (max-width: 450px) {
+        display: none;
+      }
+    }
+    .img-card1 {
+      content: url("../../assets/game/Blademaster.svg");
+      width: 10%;
+      position: absolute;
+      right: 50%;
+      top: 12%;
+      z-index: 0;
+      @media (max-width: 1000px) {
+        width: 13%;
+        right: 57%;
+        top: 7%;
+      }
+      @media (max-width: 600px) {
+        width: 15%;
+        right: 64%;
+        top: 7%;
+      }
+      @media (max-width: 450px) {
+        display: none;
+      }
+    }
+    .bg-card2 {
+      content: url("../../assets/game/PRORES_000.svg");
+      width: 20%;
+      position: absolute;
+      right: 45%;
+      top: 32%;
+      z-index: 0;
+      @media (max-width: 1000px) {
+        width: 24%;
+        right: 55%;
+        top:20%;
+      }
+      @media (max-width: 600px) {
+        width: 29%;
+        right: 60%;
+        top:20%;
+      }
+      @media (max-width: 450px) {
+        display: none;
+      }
+    }
+    .img-card2 {
+      content: url("../../assets/game/game\ character\ 2.svg");
+      width: 10%;
+      position: absolute;
+      right: 55%;
+      top: 31%;
+      z-index: 0;
+      @media (max-width: 1000px) {
+        width: 13%;
+        right: 65%;
+        top: 19%;
+      }
+      @media (max-width: 600px) {
+        width: 15%;
+        right: 73.5%;
+        top: 19%;
+      }
+      @media (max-width: 450px) {
+        display: none;
+      }
+    }
+    .bg-card3 {
+      content: url("../../assets/game/bg2.svg");
+      width: 20%;
+      position: absolute;
+      right: 45%;
+      top: 52%;
+      z-index: 0;
+      @media (max-width: 1000px) {
+        width: 26%;
+        right: 53%;
+        top:37%;
+      }
+      @media (max-width: 600px) {
+        width: 29%;
+        right: 59%;
+        top:37%;
+      }
+      @media (max-width: 450px) {
+        display: none;
+      }
+    }
+    .img-card3 {
+      content: url("../../assets/game/game\ character\ 3.svg");
+      width: 8%;
+      position: absolute;
+      right: 55.2%;
+      top: 53%;
+      z-index: 0;
+      @media (max-width: 1000px) {
+        width: 11%;
+        right: 66%;
+        top: 37.4%;
+      }
+      @media (max-width: 600px) {
+        width: 12%;
+        right: 74%;
+        top: 37.4%;
+      }
+      @media (max-width: 450px) {
+        display: none;
+      }
+    }
+    .bg-card4 {
+      content: url("../../assets/game/astronaut\ lost\ in\ deep\ space.svg");
+      width: 20%;
+      position: absolute;
+      right: 39%;
+      top: 72%;
+      z-index: 0;
+      @media (max-width: 1000px) {
+        width: 27%;
+        right: 45%;
+        top:50%;
+      }
+      @media (max-width: 600px) {
+        width: 29%;
+        right: 50%;
+        top:48%;
+      }
+      @media (max-width: 450px) {
+        display: none;
+      }
+    }
+    .img-card4 {
+      content: url("../../assets/game/game\ character\ 4.svg");
+      width: 8%;
+      position: absolute;
+      right: 49.2%;
+      top: 73%;
+      z-index: 0;
+      @media (max-width: 1000px) {
+        width: 10%;
+        right: 59%;
+        top: 51.5%;
+      }
+      @media (max-width: 600px) {
+        width: 10%;
+        right: 66%;
+        top: 50%;
+      }
+      @media (max-width: 450px) {
+        display: none;
+      }
+    }
+  }
+}
+
+
+@keyframes typing {
+  from {
+      width: 0;
+  }
+}
+
+@keyframes blinking {
+  50% {
+      border-color: transparent;
+  }
+}
